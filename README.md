@@ -20,6 +20,9 @@ python3
 starts the script collects 20 frames, shows the preview and so for 1/3 of a second it'll show the image. 
 It saves the intrinsics as K.yaml 
 
+source /home/kaliber/scope-env/bin/activate && python calibrateScope.py --preview --format UYVY --samples 300 
+this line allows for 300 frames so 5 seconds
+
 it will look like this 
 
 camera_matrix:
