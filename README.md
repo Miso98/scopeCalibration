@@ -1,27 +1,36 @@
 Stryker 1588 AIM CCU connected to an advantech edge device via DVI capture card 
 
+```bash
  v4l2-ctl --list-devices
+```
 
  /dev/video0 is generally the only one connected to the edge device
-
+ 
+```bash
  v4l2-ctl -d /dev/video0 -i 1 
-
+```
  allows v4l2 to access capture card as a video source 
  
- gst-launch-1.0 v4l2src device=/dev/video0 ! videoconvert ! ximagesink
+ ```bash
+gst-launch-1.0 v4l2src device=/dev/video0 ! videoconvert ! ximagesink
+```
 
 allows us in base environment to see the scope output 
 
+``` bash
 python3
      /home/kaliber/Downloads/Scope-Calibration-ToolKit/
      Scope-Calibration-ToolKit/calibrateScope.py
      --device 0 --preview
+```
 
 starts the script collects 20 frames, shows the preview and so for 1/3 of a second it'll show the image. 
 It saves the intrinsics as K.yaml 
 
+```bash
 source /home/kaliber/scope-env/bin/activate && python calibrateScope.py --preview --format UYVY --samples 300 
 this line allows for 300 frames so 5 seconds
+```
 
 it will look like this 
 
