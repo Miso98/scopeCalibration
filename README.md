@@ -1,6 +1,15 @@
 Dependencies
+
+
+
 opencv-contrib-python==4.8.0.76
+
+
+
 numpy==1.26.4
+
+
+
 PyYAML==6.0.3
 
 Stryker 1588 AIM CCU connected to an advantech edge device via DVI capture card 
